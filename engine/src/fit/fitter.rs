@@ -993,7 +993,7 @@ pub fn fit(opts: &FitOptions, refs: &RefSet, physical_template: &str, sl990_temp
     eq_lines.push(unison::unison_pass(&mut p, refs, &notes, threads));
     let (drop_lines, _) = drop_polish(&mut p, refs, &notes, threads);
     eq_lines.extend(drop_lines);
-    // Not applied since 2026-11-19: fitting the tail on long-hold v64 single notes made the short-hold pedal-pairs dry rings 5-22 dB too quiet (docs/reports/2026-11-19-engine-polish.md).
+    // Not applied since 2026-11-19: fitting the tail on long-hold v64 single notes made the short-hold pedal-pairs dry rings 5-22 dB too quiet.
     let mut tail_copy = p;
     eq_lines.push(format!("report only (not applied): {}", damper_tail_pass(&mut tail_copy, refs, &notes, threads)));
     eq_lines.push(format!("report only (not applied): {}", late_tail::late_tail_pass(&mut tail_copy, refs, &notes, threads)));

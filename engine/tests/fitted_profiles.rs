@@ -16,7 +16,7 @@ const SL990: &str = include_str!("../profiles/physical_sl990.ron");
 
 /// Per-note gate misses accepted for this ship; field names level, d1, d2, release, centroid, cents.
 /// Each entry has a trailing comment with the measured value and the limit.
-/// Reasons (details in docs/reports/2026-11-19-engine-polish.md):
+/// Reasons:
 /// - d1/d2 note 57: Pianoteq decays smoothly there; our first drop is too deep and the second too shallow, which no t60, aftersound or after_level step fixes.
 /// - d1 notes 88, 96, 99, 104, 108: the high treble, where the first-drop slope is a fit limit (note 96 is shortened by the t60 order pass).
 /// - d2 notes 90, 98: the second drop in the high treble sits just past the limit after the treble brightness and unison passes (fit limit).

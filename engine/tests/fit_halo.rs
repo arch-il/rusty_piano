@@ -43,7 +43,7 @@ fn shipped_halo_matches_fit() {
         let last_trusted = ModalResonance { strength: 0.25, partials: 2, max_hz: 2200.0 };
         assert_eq!(physical.resonance, last_trusted);
         assert_eq!(sl990.resonance, last_trusted);
-        // 96: -21.5 dB on 2026-11-19 (was -2.7 before the treble direct boost); excluded from the halo fit, listed for listening in docs/reports/2026-11-19-engine-polish.md
+        // 96: -21.5 dB on 2026-11-19 (was -2.7 before the treble direct boost); excluded from the halo fit
         let refs = [(28u8, -8.0f64), (36, 7.6), (48, 2.7), (60, 0.1), (72, 4.0), (84, 6.1)];
         let dry = rusty_piano_engine::fit::halo::dry_errors(&physical, 8);
         for (note, w1, w2) in &dry {

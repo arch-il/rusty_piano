@@ -218,7 +218,7 @@ A second run with no change in the profile prints `vs previous: 39 segments, mea
 
 ## Fitting to reference renders
 
-EXPERIMENTAL. A fitter compares the physical model with Pianoteq 9 renders (single notes at velocities 16 to 127 plus the test piece) and tunes the per-note table and a few globals. Status: `profiles/physical.ron` and `profiles/physical_sl990.ron` ship the fit (88 notes, 2026-11-06). The shipped-profile gate is `cargo test --release --test fitted_profiles` (needs the private references for the full per-note gate; it is skipped without them). Per-note gate misses that were accepted are listed in `tests/fitted_profiles.rs` (`EXCEPTIONS`) and in `docs/reports/2026-11-06-physical-engine-m6-fit.md`.
+EXPERIMENTAL. A fitter compares the physical model with Pianoteq 9 renders (single notes at velocities 16 to 127 plus the test piece) and tunes the per-note table and a few globals. Status: `profiles/physical.ron` and `profiles/physical_sl990.ron` ship the fit (88 notes, 2026-11-06). The shipped-profile gate is `cargo test --release --test fitted_profiles` (needs the private references for the full per-note gate; it is skipped without them). Per-note gate misses that were accepted are listed in `tests/fitted_profiles.rs` (`EXCEPTIONS`).
 
 Commands, from `engine/`:
 

@@ -1,5 +1,4 @@
-# >>> manager (managed block, do not edit) >>>
-.manager/
+# Secrets and local junk
 .env
 .env.*
 !.env.example
@@ -28,7 +27,6 @@ secrets.*
 Thumbs.db
 tests/e2e/screenshots/
 tests/e2e/scratch/
-# <<< manager <<<
 
 target/
 engine/setup.ron
@@ -66,5 +64,7 @@ coach/data/plan/journal/*
 coach/data/plan/pieces/*
 !coach/data/plan/pieces/README.md
 
-# Claude Code: commit .claude/commands/, never the worktrees
-.claude/worktrees/
+# Local only: Claude Code settings and skills, and the coach skill tests that read them
+.claude/
+coach/tests/skill_check.py
+coach/tests/test_skill_coach*.py
